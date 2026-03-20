@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Glob",
+      "WebSearch",
+      "WebFetch",
+      "Agent",
+      "Bash(mkdir:*)",
+      "Bash(ls:*)"
+    ]
+  }
+}
